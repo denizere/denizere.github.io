@@ -1,0 +1,1 @@
+Upload your portrait as assets/images/profile.png, cedar image as assets/images/cedar.png, and CV as assets/pdf/Deniz_Erezyilmaz_CV.pdf
